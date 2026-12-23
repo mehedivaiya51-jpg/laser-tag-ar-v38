@@ -1,4 +1,4 @@
-name: Deploy Laser Tag AR v39 to Pages
+name: Deploy Laser Tag AR v40 to Pages
 on:
   workflow_dispatch:
   push:
@@ -17,10 +17,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Download v39 zip
+      - name: Download v40 zip
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download v39 --repo "${{ github.repository }}" --pattern "*.zip"
+        run: gh release download v40 --repo "${{ github.repository }}" --pattern "*.zip"
       - name: Unzip unchanged
         run: |
           mkdir -p site
